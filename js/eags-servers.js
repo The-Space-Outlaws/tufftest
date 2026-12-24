@@ -1,6 +1,7 @@
 (function () {
     var servers = [
         { addr: "wss://tuffest.org", name: "§c§ltuffnet" },
+         { addr: "wss://tuffest.org", name: "§c§lspaceoutlawznet" },
         { addr: "wss://tuff.ws", name: "§c§ltuffnet" }
     ];
 
